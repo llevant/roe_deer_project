@@ -7,7 +7,7 @@ counts = []
 with open("data/tannenberg_counts.txt") as f:
     for line in f:
         fields = line.strip().split(",")   # e.g. ["2018", "31"]
-        counts.append(int(fields[0]))
+        counts.append(int(fields[1]))
 
 mean = np.mean(counts)
 print(f"Mean count: {mean:.1f} roe deer")
